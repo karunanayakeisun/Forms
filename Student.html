@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+    <link rel="stylesheet" href="C:\ICET\Internet Technology\Forms\css\style.css">
+</head>
+
+<body>
+    <center>
+        <h1>Student Information Form</h1>
+    </center>
+
+    
+
+    <br><br><br>
+    <table width="100%">
+        <tr>
+            <td width="50%">
+                <fieldset>
+                    <legend>Personal infromations</legend>
+                    <h2>Enter the name</h2>
+                    <input type="text" placeholder="full name">
+                    <br><br>
+                    <h2>Birth of Date</h2>
+                    <input type="date">
+                    <br><br>
+                    <h2>city</h2>
+                    <input type="search" list="city" placeholder="search city">
+                    <datalist id="city">
+                        <option value="Colombo"></option>
+                        <option value="Panadura"></option>
+                        <option value="Kalutara"></option>
+                    </datalist>
+                    <br><br>
+                    <h2>Telephone Number</h2>
+                    <input type="tel" placeholder="telephone number">
+                </fieldset>
+            </td>
+            <br><br>
+            <td>
+                <fieldset>
+                    <legend>password for new account</legend>
+
+                    <h2>Enter the password for new account</h2>
+                    <input type="password" placeholder="password">
+                    <input type="button" value="confirm">
+                    <br><br>
+                </fieldset>
+                <br><br>
+                <fieldset>
+                    <legend>Payment details</legend>
+                    <h2>Upload the payment slip here</h2>
+                    <input type="file">
+                </fieldset>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <input type="checkbox">
+    <h3>I here by confirm all these informations are true </h3>
+    <br><br>
+    <h2>How to you rate our service</h2>
+    <input type="range">
+    <br><br>
+    <input type="button" value="Done">
+</body>
+
+</html>

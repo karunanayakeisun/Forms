@@ -1,0 +1,16 @@
+body {
+        background-image: url(https://img.magnific.com/free-photo/sky-sunset_1203-1666.jpg?semt=ais_hybrid&w=740&q=80);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        min-height: 100vh;
+        margin: 0;
+     }
+
+p {
+   background-color: antiquewhite; 
+
+   padding: 50px;
+   border: 50cqb;
+   /* margin: 50px; */
+}
